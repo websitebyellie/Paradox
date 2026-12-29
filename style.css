@@ -19,9 +19,10 @@
      --space-xl: 48px;
      --space-xxl: 64px;
      --space-xxxl: 128px;
+     --space-xxxxl: 190px;
 
      --header-height: 60px;
-     --transition: .2s ease;
+     --transition: .15s ease;
 }
 
 * {
@@ -124,7 +125,7 @@ body {
      justify-content: center;
      gap: 5px;
      border: 1px solid var(--border-color);
-     background: rgba(255,255,255,0.1);
+     background: rgba(0,0,0,0.1);
      border-radius: 5px;
      cursor: pointer;
      backdrop-filter: blur(20px);
@@ -150,7 +151,7 @@ body {
      right: var(--space-xl);
      border-radius: 20px;
      padding: 0px;
-     background: rgba(255,255,255,0.1);
+     background: rgba(0,0,0,.2);
      backdrop-filter: blur(20px);
      border: 1px solid var(--border-color);
      opacity: 0;
@@ -159,12 +160,14 @@ body {
 }
 .nav-screen li {
      list-style: none;
-     padding: var(--space-sm) var(--space-md);;
+     
      border-bottom: 1px solid var(--border-color);
-     color: #d3d3d3;
+     color: #bdbdbd;
      transition: var(--transition);
      cursor: pointer;
-     font-size: 1px;
+}
+.nav-screen li:nth-child(4) {
+     border-bottom: none;
 }
 .nav-screen .active {
      color: var(--ink-color);
@@ -186,6 +189,7 @@ body {
 }
 .nav-screen.show li {
      font-size: var(--body-font-size);
+     padding: var(--space-sm) var(--space-md);
 }
 
 .nav-screen li:hover {
@@ -263,8 +267,12 @@ body {
      .nav-screen li {
           padding: var(--space-md);
      }
+     .hero {
+          align-items: flex-start;
+     }
      .hero-content {
           padding: var(--space-lg);
+          margin-top: var(--space-xxxxl);
      }
      .hero .headline {
           font-size: 64px;
