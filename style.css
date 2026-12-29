@@ -22,7 +22,7 @@
      --space-xxxxl: 190px;
 
      --header-height: 60px;
-     --transition: .15s ease;
+     --transition: .3s ease;
 }
 
 * {
@@ -160,7 +160,7 @@ body {
 }
 .nav-screen li {
      list-style: none;
-     
+     font-size: 14px;
      border-bottom: 1px solid var(--border-color);
      color: #bdbdbd;
      transition: var(--transition);
@@ -186,9 +186,11 @@ body {
      flex-direction: column;
      visibility: visible;
      opacity: 1;
+     box-shadow: 0px 0px 40px black;
 }
+
 .nav-screen.show li {
-     font-size: var(--body-font-size);
+     font-size: 14px;
      padding: var(--space-sm) var(--space-md);
 }
 
