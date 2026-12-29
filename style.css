@@ -1,0 +1,274 @@
+:root {
+     --bg-color: #0a0a0a;
+     --ink-color: white;
+     --border-color: #333333;
+     --accent-color: white;
+
+     --headline-font-family: "Poppins";
+     --sub-headline-font-family: "Poppins";
+     --body-font-family: "Poppins";
+     --headline-font-size: 64px;
+     --sub-headline-font-size: 30px;
+     --body-font-size: 16px;
+
+     --space-xxs: 4px;
+     --space-xs: 8px;
+     --space-sm: 16px;
+     --space-md: 24px;
+     --space-lg: 32px;
+     --space-xl: 48px;
+     --space-xxl: 64px;
+     --space-xxxl: 128px;
+
+     --header-height: 60px;
+     --transition: .2s ease;
+}
+
+* {
+     box-sizing: border-box;
+}
+
+body {
+     margin: 0px;
+     padding: 0px;
+     background: var(--bg-color);
+}
+.headline {
+     font-family: var(--headline-font-family);
+     font-size: var(--headline-font-size);
+     color: var(--ink-color);
+     margin: 0px;
+     letter-spacing: -3px;
+     line-height: calc(var(--headline-font-size) + var(--space-xs));
+}
+.sub-headline {
+     font-family: var(--sub-headline-font-family);
+     font-size: var(--sub-headline-font-size);
+     color: var(--ink-color);
+     margin: 0px;
+     letter-spacing: -1px;
+     line-height: calc(var(--sub-headline-font-size) + var(--space-xs));
+     transition-delay: .5s ease;
+     font-weight: normal;
+}
+.body-text {
+     font-family: var(--body-font-family);
+     font-size: var(--body-font-size);
+     color: var(--ink-color);
+     margin: 0px;
+     letter-spacing: .5px;
+     transition-delay: 1s ease;
+}
+.cta {
+     font-family: var(--body-font-family);
+     font-size: var(--body-font-size);
+     background: var(--accent-color);
+     padding: var(--space-xs) var(--space-sm);
+     border: none;
+     color: var(--bg-color);
+     border-radius: 5px;
+}
+.cta-sec {
+     font-family: var(--body-font-family);
+     font-size: var(--body-font-size);
+     background: none;
+     color: var(--ink-color);
+     border: none;
+     padding: var(--space-xs) var(--space-sm);
+     border-radius: 5px;
+}
+.cta i, .cta-sec i {
+     margin-left: var(--space-xxs);
+}
+.cta, .cta-sec {
+     display: flex;
+     align-items: center;
+     gap: var(--space-xxs);
+     cursor: pointer;
+}
+.desktop-disappear {
+     visibility: hidden;
+     display: none;
+}
+.mobile-disappear {
+     visibility: visible;
+     display:block;
+}
+
+.header {
+     height: var(--header-height);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     position: fixed;
+     top: 0px;
+     left: 0px;
+     width: 100%;
+}
+.header-container {
+     width: 100%;
+     height: 100%;
+     padding: var(--space-xs) var(--space-xl);
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+.nav-btn {
+     width: 41px;
+     height: 41px;
+     padding: 10px;
+     background: none;
+     border: none;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     gap: 5px;
+     border: 1px solid var(--border-color);
+     background: rgba(255,255,255,0.1);
+     border-radius: 5px;
+     cursor: pointer;
+     backdrop-filter: blur(20px);
+}
+.nav-btn .hamburger {
+     width: 100%;
+     height: 1px;
+     background: white;
+     border-radius: 50px;
+}
+.header-logo {
+     height: 90%;
+}
+.cta-navbtn-wrapper {
+     display: flex;
+     align-items: center;
+     gap: var(--space-sm);
+}
+
+.nav-screen {
+     position: fixed;
+     top: var(--header-height);
+     right: var(--space-xl);
+     border-radius: 20px;
+     padding: 0px;
+     background: rgba(255,255,255,0.1);
+     backdrop-filter: blur(20px);
+     border: 1px solid var(--border-color);
+     opacity: 0;
+     visibility: hidden;
+     transition:var(--transition);
+}
+.nav-screen li {
+     list-style: none;
+     padding: var(--space-sm) var(--space-md);;
+     border-bottom: 1px solid var(--border-color);
+     color: #d3d3d3;
+     transition: var(--transition);
+     cursor: pointer;
+     font-size: 1px;
+}
+.nav-screen .active {
+     color: var(--ink-color);
+}
+.nav-screen .cta {
+     color: black;
+     border-bottom-left-radius: 20px;
+     border-bottom-right-radius: 20px;
+}
+.nav-screen .cta:hover{
+     color:black;
+}
+
+.nav-screen.show {
+     display: flex;
+     flex-direction: column;
+     visibility: visible;
+     opacity: 1;
+}
+.nav-screen.show li {
+     font-size: var(--body-font-size);
+}
+
+.nav-screen li:hover {
+     color: var(--ink-color);
+}
+
+.hero {
+     display: flex;
+     align-items: flex-end;
+     width: 100%;
+     height: 100vh;
+     background: linear-gradient(to bottom, rgba(0,0,0,.8), transparent), url(imgs/hero/hero.webp) ;
+     background-size: cover;
+}
+.hero-content {
+     padding: var(--space-xxl);
+     margin-bottom: var(--space-xl);
+}
+.hero .headline {
+     --headline-font-size: 150px;
+     letter-spacing: -12px;
+}
+.hero-content .body-text {
+     margin-top: var(--space-sm);
+}
+.hero-content .cta {
+     margin-top: var(--space-xl);
+     margin-bottom: var(--space-md);
+     width: 170px;
+     display: flex;
+     justify-content: center;
+}
+.hero-content .cta-sec {
+     width: 170px;
+     display: flex;
+     justify-content: center;
+}
+
+@media (max-width: 800px) {
+     :root {
+          --headline-font-size: 48px;
+          --sub-headline-font-size: 30px;
+          --body-font-size: 20px;
+          --header-height: 100px;
+     }
+     .header-container {
+          padding: var(--space-xs) var(--space-md);
+          align-items: center;
+     }
+     .mobile-disappear {
+          display: none;
+     }
+     .desktop-disappear {
+          visibility: visible;
+          display: block;
+     }
+     .nav-btn {
+          height: 60px;
+          width: 60px;
+          padding: 12px;
+          gap: 9px;
+          border-radius: 50px;
+     }
+     .header-logo {
+          height: 50px;
+     }
+     .nav-screen {
+          right: var(--space-md);
+     }
+
+     .nav-screen .cta {
+          opacity: 1;
+     }
+
+     .nav-screen li {
+          padding: var(--space-md);
+     }
+     .hero-content {
+          padding: var(--space-lg);
+     }
+     .hero .headline {
+          font-size: 64px;
+          letter-spacing: -4px;
+          line-height: 64px;
+     }
+}
