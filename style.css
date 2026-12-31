@@ -358,6 +358,80 @@ body::-webkit-scrollbar {
 .gallery-card-10 {background: url(imgs/gallery/photo-10.avif);}
 .gallery-card-11 {background: url(imgs/gallery/photo-11.avif); background-position-y: top;}
 
+.services {
+     padding: var(--space-xxxl) var(--space-xxl);
+}
+
+.services details {
+     width: 100%;
+     padding: var(--space-xxl) var(--space-lg);
+     
+     background-size: cover;
+}
+.services summary {
+     cursor: pointer;
+     list-style: none;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+.service-container {
+     margin-top: var(--space-xl);
+}
+.services .body-text, .services .cta {
+}
+.services .service-content {
+     display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: var(--space-xxxl);
+     margin-top: var(--space-lg);
+}
+.services .service-content * {
+}
+.services ul {
+     padding: 0px;
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-start;
+     margin: 0px;
+     align-items: flex-start;
+}
+.services ul .headline {
+     padding: 0px;
+     margin: 0px;
+}
+
+.services ul .cta-sec:nth-child(2) {
+     margin-top: var(--space-md);
+}
+.services ul .cta-sec {
+     padding: var(--space-xs) 0px;
+     border-bottom: 1px solid var(--ink-color);
+     width: auto;
+     border-radius: 0px;
+}
+.services .details1 {
+     background: linear-gradient(to top, rgba(0,0,0,0.8), transparent), url(imgs/services/photobooth.jpg);
+     background-size: cover;
+     background-position: center;
+}
+.services .details2 {
+     background: linear-gradient(rgba(0,0,0,.33), rgba(0,0,0,.33)), url(imgs/services/product.jpg);
+     background-size: cover;
+     background-position: center;
+}
+.services .details3 {
+     background: linear-gradient(to top, rgba(0,0,0,0.8), transparent), url(imgs/services/videography.jpg);
+     background-size: cover;
+     background-position: center;
+}
+.services .details4 {
+     background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url(imgs/services/campaign.jpg);
+     background-size: cover;
+     background-position: center;
+}
+
+
 @media (max-width: 800px) {
      :root {
           --headline-font-size: 48px;
@@ -448,6 +522,23 @@ body::-webkit-scrollbar {
      }
      .gallery .cta {
           padding: var(--space-md);
+          margin-top: var(--space-lg);
+     }
+     .services {
+          padding: var(--space-xxl) var(--space-md)
+     }
+     .services details .headline {
+          font-size: 32px;
+          letter-spacing: -1px;
+          line-height: 32px;
+     }
+     .services .service-content {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: var(--space-xl);
+          margin-top: var(--space-lg);
+     }
+     .services .cta {
           margin-top: var(--space-lg);
      }
 }
