@@ -376,6 +376,7 @@ body::-webkit-scrollbar {
           visibility: visible;
           display: block;
      }
+     
      .nav-btn {
           height: 60px;
           width: 60px;
@@ -423,6 +424,12 @@ body::-webkit-scrollbar {
           columns: 2;
           column-gap: var(--space-xs);
      }
+     .gallery-container.mobile-disappear {
+          display: none;
+     }
+     .gallery-container.desktop-disappear {
+          display: block;
+     }
 
      .gallery-container .gallery-card {
           width: 100%;
@@ -431,6 +438,7 @@ body::-webkit-scrollbar {
           border-radius: 12px;
           height: auto;
           aspect-ratio: unset;
+          opacity: 1;
      }
      .gallery-container .gallery-card:hover {
           opacity: 1;
@@ -439,6 +447,7 @@ body::-webkit-scrollbar {
           display: none;
      }
      .gallery .cta {
-          padding: var(--space-md)
+          padding: var(--space-md);
+          margin-top: var(--space-lg);
      }
 }
