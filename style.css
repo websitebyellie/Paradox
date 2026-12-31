@@ -252,7 +252,7 @@ body::-webkit-scrollbar {
      display: grid;
      grid-template-columns: repeat(3, minmax(0, 1fr));
      gap: var(--space-sm);
-     align-self: center;
+     align-self: start;
 }
 .gallery-content {
      display: flex;
@@ -260,6 +260,9 @@ body::-webkit-scrollbar {
      align-items: flex-end;
      justify-content: flex-start;
      
+}
+.gallery .headline {
+     margin-bottom: var(--space-lg);
 }
 .disappear-before-hover {
      opacity: 0;
@@ -270,7 +273,6 @@ body::-webkit-scrollbar {
 .gallery-container .gallery-card {
      width: 100%;
      aspect-ratio: 4/3;
-     background: url(imgs/hero/hero.webp);
      opacity: 0.2;
      border-radius: 25px;
      background-size: cover;
@@ -279,13 +281,14 @@ body::-webkit-scrollbar {
      display: flex;
      justify-content: center;
      align-items: center;
+     background-position: center;
 }
 
 .gallery-container .gallery-card .cta {
      box-shadow: 0px 0px 20px black;
 }
 .gallery-container .gallery-card:hover {
-     opacity: 0.5;
+     opacity: 0.7;
      scale: 0.97;
 }
 
@@ -325,7 +328,7 @@ body::-webkit-scrollbar {
      margin-top: var(--space-lg);
 }
 .gallery-result-container {
-     margin-top: var(--space-md);
+     margin-top: var(--space-xs);
      display: flex;
      flex-direction: column;
      gap: var(--space-xs);
@@ -337,6 +340,23 @@ body::-webkit-scrollbar {
      top: 0px;
      right: 0px;
 }
+
+.gallery-container.desktop-disappear {
+     display: none;
+}
+
+.gallery-card-0 {background: url(imgs/hero/hero.webp);}
+.gallery-card-1 {background: url(imgs/gallery/photo-1.avif);}
+.gallery-card-2 {background: url(imgs/gallery/photo-2.avif);}
+.gallery-card-3 {background: url(imgs/gallery/photo-3.avif);}
+.gallery-card-4 {background: url(imgs/gallery/photo-4.avif);}
+.gallery-card-5 {background: url(imgs/gallery/photo-5.avif);}
+.gallery-card-6 {background: url(imgs/gallery/photo-6.avif);}
+.gallery-card-7 {background: url(imgs/gallery/photo-7.avif);}
+.gallery-card-8 {background: url(imgs/gallery/photo-8.avif);}
+.gallery-card-9 {background: url(imgs/gallery/photo-9.avif);}
+.gallery-card-10 {background: url(imgs/gallery/photo-10.avif);}
+.gallery-card-11 {background: url(imgs/gallery/photo-11.avif); background-position-y: top;}
 
 @media (max-width: 800px) {
      :root {
@@ -388,5 +408,37 @@ body::-webkit-scrollbar {
           font-size: 64px;
           letter-spacing: -4px;
           line-height: 64px;
+     }
+     .gallery {
+          display: flex;
+          flex-direction: column-reverse;
+          padding: var(--space-xxl) var(--space-md);
+          gap: var(--space-xxs)
+     }
+     .gallery-content {
+          align-items: flex-start;
+     }
+     .gallery-container {
+          display: unset;
+          columns: 2;
+          column-gap: var(--space-xs);
+     }
+
+     .gallery-container .gallery-card {
+          width: 100%;
+          margin-bottom: var(--space-xs);
+          break-inside: avoid;
+          border-radius: 12px;
+          height: auto;
+          aspect-ratio: unset;
+     }
+     .gallery-container .gallery-card:hover {
+          opacity: 1;
+     }
+     .gallery-container .gallery-card .cta {
+          display: none;
+     }
+     .gallery .cta {
+          padding: var(--space-md)
      }
 }
